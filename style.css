@@ -1,0 +1,157 @@
+:root{
+    --bg:#f7f8fc;
+    --surface:#ffffff;
+    --text:#192238;
+    --muted:#64708a;
+    --accent:#6258e8;
+    --border:#e6e8f0;
+}
+
+[data-theme="dark"]{
+    --bg:#111522;
+    --surface:#191f30;
+    --text:#f0f2fa;
+    --muted:#a9b1c6;
+    --accent:#a39cff;
+    --border:#30374b;
+}
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:Segoe UI,sans-serif;
+}
+
+.container{
+    width:min(1100px,95%);
+    margin:auto;
+}
+
+header{
+    padding:20px 0;
+    border-bottom:1px solid var(--border);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.brand{
+    font-size:1.3rem;
+    font-weight:bold;
+    text-decoration:none;
+    color:var(--text);
+}
+
+.brand span{
+    color:var(--accent);
+}
+
+.nav-links{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:var(--text);
+}
+
+.theme-toggle{
+    cursor:pointer;
+}
+
+.hero{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:40px;
+    padding:80px 0;
+}
+
+.profile-card,
+.card{
+    background:var(--surface);
+    padding:25px;
+    border-radius:15px;
+    border:1px solid var(--border);
+}
+
+.avatar{
+    width:100px;
+    height:100px;
+    background:var(--accent);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    margin:auto;
+    font-size:2rem;
+    font-weight:bold;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+section{
+    padding:40px 0;
+}
+
+.tag-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.tag{
+    background:var(--accent);
+    color:white;
+    padding:8px 15px;
+    border-radius:20px;
+}
+
+.button{
+    padding:10px 20px;
+    background:var(--accent);
+    color:white;
+    text-decoration:none;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.secondary{
+    background:white;
+    color:black;
+    border:1px solid #ddd;
+}
+
+.footer-inner{
+    padding:20px 0;
+    display:flex;
+    justify-content:space-between;
+}
+
+@media(max-width:768px){
+
+.hero{
+    grid-template-columns:1fr;
+}
+
+.grid{
+    grid-template-columns:1fr;
+}
+
+}
