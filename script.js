@@ -1,3 +1,6 @@
+function {
+    console.log("Testing failure");
+}
 const root = document.documentElement;
 
 const toggleBtn =
